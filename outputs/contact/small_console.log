@@ -1,0 +1,13 @@
+using C compiler: ‘cc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0’
+cc -I"/usr/share/R/include" -DNDEBUG       -fpic  -g -O2 -ffile-prefix-map=/build/r-base-q4O9sq/r-base-4.6.2=. -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2  -c gram.c -o gram.o
+cc -shared -L/usr/lib/R/lib -Wl,-Bsymbolic-functions -flto=auto -ffat-lto-objects -flto=auto -Wl,-z,relro -o gram.so gram.o -L/usr/lib/R/lib -lR
+2026-12-07 19:59:51 [10.4s] fit 1 
+2026-12-07 19:59:51 [10.4s] fit 153 
+2026-12-07 19:59:51 [10.5s] fit 2 
+2026-12-07 19:59:51 [10.6s] fit 7 
+2026-12-07 19:59:51 [10.7s] fit 65 
+2026-12-07 19:59:51 [10.7s] fit 77 
+2026-12-07 19:59:51 [10.8s] fit 154 
+2026-12-07 20:00:33 [52.7s] scored position 1 pairs 5 
+2026-12-07 20:00:38 [57.7s] scored position 153 pairs 1 
+2026-12-07 20:00:38 [57.7s] complete 6 pairs 

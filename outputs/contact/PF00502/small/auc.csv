@@ -1,0 +1,4 @@
+"family","configuration","pairs","positives","method","auc","paper_auc","full_minus_paper","tail_rank_auc"
+"PF00502","small",6,2,"CATParc",1,0.859,NA,0.75
+"PF00502","small",6,2,"L2",0.25,0.597,NA,0.25
+"PF00502","small",6,2,"SUP",0.25,0.597,NA,0.25

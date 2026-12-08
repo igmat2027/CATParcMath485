@@ -1,0 +1,46 @@
+MSA: 1817 154 
+Encoded: 1817 2461 
+Groups: 154  range: 3 20 
+Predictors: 1817 2446  groups: 152 
+ position response_columns coefficient_rows nonzero_coefficients residual_rms
+        1                8             2446                  608    0.7201151
+        2                7             2446                  525    0.8011291
+  method       statistic           p_value
+ CATParc 2139.1797460028 2.31566097111e-30
+      L2  403.1545898447 6.31568576572e-15
+     SUP   78.9880138335 0.00000000000e+00
+                phase seconds
+ preprocess_and_slice   2.344
+       fit_position_1   6.095
+       fit_position_2   3.378
+                tests   0.113
+                total  12.041
+Failed to connect to bus: Operation not permitted (consider using --machine=<user>@.host --user to connect to bus of other user)
+Warning in system("timedatectl", intern = TRUE) :
+  running command 'timedatectl' had status 1
+R version 4.6.2 (2026-10-29)
+Platform: x86_64-pc-linux-gnu
+Running under: Ubuntu 22.04.5 LTS
+
+Matrix products: default
+BLAS:   /usr/lib/x86_64-linux-gnu/blas/libblas.so.3.10.0 
+LAPACK: /usr/lib/x86_64-linux-gnu/lapack/liblapack.so.3.10.0  LAPACK version 3.10.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: America/New_York
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] CATParc_0.1.0
+
+loaded via a namespace (and not attached):
+[1] MSGLasso_2.1   compiler_4.6.2 tools_4.6.2    coop_0.6-3     pracma_2.4.6  
+Wall time 12.50 s | Peak RSS 299620 KiB
