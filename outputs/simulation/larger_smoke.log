@@ -1,0 +1,12 @@
+2026-12-07 23:27:05 [0.39s] 1284 eligible rows, 1200 sampled, 25 positions (195 indicators), 250 null and 50 nominal alternative pairs | 3 replication(s), 2 worker(s) 
+2026-12-07 23:27:17 [12.68s] rep 1 fit and test 9.574s, validation 2.133s, reused 457/600 directions 
+2026-12-07 23:27:27 [22.41s] rep 2 fit and test 9.726s, validation 0.000s, reused 454/600 directions 
+2026-12-07 23:27:27 [22.46s] rep 3 fit and test 9.770s, validation 0.000s, reused 449/600 directions 
+2026-12-07 23:27:27 [22.48s] Validated 6 pairs against direct fits. Maximum residual difference 3.11e-13, relative statistic difference 8.88e-14, absolute p-value difference 4.17e-14 
+2026-12-07 23:27:27 [22.49s] Complete 3 replications. 0 test warnings. 
+2026-12-07 23:27:42 [0.29s] 1284 eligible rows, 1200 sampled, 25 positions (195 indicators), 250 null and 50 nominal alternative pairs | 3 replication(s), 2 worker(s) 
+2026-12-07 23:27:49 [7.71s] rep 3 fit and test 6.847s, validation 0.000s, reused 449/600 directions 
+2026-12-07 23:27:49 [7.71s] Validated 6 pairs against direct fits. Maximum residual difference 3.11e-13, relative statistic difference 8.88e-14, absolute p-value difference 4.17e-14 
+2026-12-07 23:27:49 [7.71s] Complete 3 replications. 0 test warnings. 
+Wall time 22.80 s | Peak RSS 168612 KiB
+Checkpoint validation: only replication 3 was rerun. Permutations, statistics, and p-values matched exactly.

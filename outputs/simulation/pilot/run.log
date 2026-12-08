@@ -1,0 +1,15 @@
+2026-12-07 23:26:18 [0.42s] 1444 eligible rows, 1000 sampled, 15 positions (106 indicators), 75 null and 30 nominal alternative pairs | 12 replication(s), 1 worker(s) 
+2026-12-07 23:26:22 [4.75s] rep 1 fit and test 2.777s, validation 0.784s, reused 120/210 directions 
+2026-12-07 23:26:25 [7.33s] rep 2 fit and test 2.569s, validation 0.000s, reused 119/210 directions 
+2026-12-07 23:26:28 [10.11s] rep 3 fit and test 2.783s, validation 0.000s, reused 120/210 directions 
+2026-12-07 23:26:30 [12.93s] rep 4 fit and test 2.816s, validation 0.000s, reused 121/210 directions 
+2026-12-07 23:26:33 [15.64s] rep 5 fit and test 2.710s, validation 0.000s, reused 120/210 directions 
+2026-12-07 23:26:36 [18.28s] rep 6 fit and test 2.638s, validation 0.000s, reused 126/210 directions 
+2026-12-07 23:26:39 [21.15s] rep 7 fit and test 2.872s, validation 0.000s, reused 127/210 directions 
+2026-12-07 23:26:41 [23.90s] rep 8 fit and test 2.749s, validation 0.000s, reused 125/210 directions 
+2026-12-07 23:26:42 [24.43s] rep 9 fit and test 0.524s, validation 0.000s, reused 129/210 directions 
+2026-12-07 23:26:45 [27.07s] rep 10 fit and test 2.643s, validation 0.000s, reused 120/210 directions 
+2026-12-07 23:26:47 [29.66s] rep 11 fit and test 2.584s, validation 0.000s, reused 124/210 directions 
+2026-12-07 23:26:50 [32.32s] rep 12 fit and test 2.662s, validation 0.000s, reused 125/210 directions 
+2026-12-07 23:26:50 [32.32s] Validated 5 pairs against direct fits. Maximum residual difference 2.07e-13, relative statistic difference 2.31e-13, absolute p-value difference 5.71e-14 
+2026-12-07 23:26:50 [32.33s] Complete 12 replications. 0 test warnings. 
