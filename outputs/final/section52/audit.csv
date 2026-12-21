@@ -1,0 +1,2 @@
+"i","j","distance","score","candidates","sequences","reuse_i","reuse_j","max_relative_error","tests","nominal","BH","R"
+82,102,3.3841,787.174301611891,142,1817,FALSE,FALSE,2.74382831386273e-15,270,52,34,"R version 4.3.3 (2024-02-29)"

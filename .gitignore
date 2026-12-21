@@ -1,7 +1,95 @@
+# Local reference and editor/agent settings
 2026_Protein-Mutations_Paper.pdf
-
 AGENTS.md
 .agents
 .aws
 .codex
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# R sessions, personal libraries and native builds
+.Rhistory
+.RData
+.RDataTmp
+.Ruserdata
+.Renviron
+.Rproj.user/
+.Rprofile.local
+Rplots.pdf
+*.Rcheck/
+renv/library/
+renv/staging/
+renv/cache/
+packrat/lib*/
+*.o
+*.so
+*.dll
+*.dylib
+
+# Python environments, caches and downloaded model weights
+.venv/
+venv/
+.conda/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.cache/
+.torch/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Scratch files and logs. The contact runner reads each baseline run.log.
+*~
+*.swp
+*.tmp
+*.bak
+*.log
+!/outputs/contact/PF*/full/run.log
+!/outputs/contact/PF00502/small/run.log
+!/outputs/contact/PF00502/final_block_check/run.log
+!/outputs/simulation/pilot/run.log
+!/outputs/simulation/larger/run.log
+!/outputs/simulation/larger_smoke.log
+!/outputs/smoke/run.log
+
+# Preserve the original PF00502 fits used by the pair and solver checks.
+/outputs/contact/PF*/full/checkpoints/
+!/outputs/contact/PF00502/full/checkpoints/
+/outputs/simulation/*/checkpoints/
+!/outputs/simulation/pilot/checkpoints/
+!/outputs/simulation/larger/checkpoints/
+
+# Keep complete working caches together locally, including .ready markers
+# and machine-specific manifests. Never publish a partial resumable run.
+esm.sqlite
+esm.sqlite-*
+/outputs/extended/full/
+/outputs/extended/excluded-auto-weighting/
+/outputs/extended/smoke/
+/outputs/extended/synthetic/
+/outputs/extended/logs/
+/outputs/extended/**/.writer.lock
+/outputs/extended/interim/simulation/
+/outputs/extended/interim/paper_preview/
+/outputs/extended/interim/updated.txt
+/outputs/extended/interim/*_metrics.csv
+/outputs/extended/interim/simulation_auc.csv
+/outputs/extended/interim/table1.csv
+/outputs/extended/interim/contact/table1.csv
+/outputs/extended/interim/contact/PF*/roc.*
+# interim/report.lock is opened for reading by scripts/finalize.py.
+/outputs/final/separation/separation.zip
 

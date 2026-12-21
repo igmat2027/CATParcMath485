@@ -1,0 +1,9 @@
+{
+  "seed": 485,
+  "replications": 50,
+  "alpha": 0.05,
+  "psicov": ["-d","0.03","-j","1","-g","1","-l","-i","99.999","-z","1"],
+  "contact_checkpoint": "esm2_t33_650M_UR50D",
+  "smoke_checkpoint": "esm2_t6_8M_UR50D",
+  "max_gap_fraction": 0.01
+}

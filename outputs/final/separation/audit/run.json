@@ -1,0 +1,34 @@
+{
+  "estimate_seconds": "under 120",
+  "elapsed_seconds": 11.741,
+  "python": "3.12.3",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "matplotlib": "3.11.2",
+  "sklearn": "1.10.0",
+  "scipy": "1.18.1",
+  "R": "Rscript (R) version 4.3.3 (2024-02-29)",
+  "views": [
+    "Common",
+    "Available"
+  ],
+  "boundary_tests": [
+    "Local",
+    "Local",
+    "Short",
+    "Short",
+    "Medium",
+    "Medium",
+    "Long"
+  ],
+  "families": 6,
+  "pairs": 65620,
+  "contacts": 3479,
+  "common_pairs": 64536,
+  "common_contacts": 3453,
+  "recovered": 42,
+  "max_original_auc_error": 0.0,
+  "auc_checks": 956,
+  "max_auc_disagreement": 1.1102230246251565e-16,
+  "status": "PASS"
+}

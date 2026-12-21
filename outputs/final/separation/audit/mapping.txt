@@ -1,0 +1,6 @@
+PF01037 35725 75 75 unique mapping verified
+PF01430 4652 264 258 unique mapping verified
+PF13560 42884 60 60 unique mapping verified
+PF00502 1817 154 154 unique mapping verified
+PF02115 2719 164 164 unique mapping verified
+PF02823 9880 78 75 unique mapping verified

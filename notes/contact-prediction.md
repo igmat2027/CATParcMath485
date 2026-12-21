@@ -1,6 +1,15 @@
-# Reproducing Table 1 for one protein family
+# Validating the three R contact scores on PF00502
 
-Run the commands from the repository root. The small run uses the complete MSA for each regression and scores selected residue pairs. The full run scores every unordered pair, including adjacent residues. The ROC script reads the saved predictions independently of the fits.
+Use the [full workflow](reproduction.md#fresh-run) for the six-method comparison.
+The commands below reproduce the earlier R validation. Run them at the
+repository root after [installing CATParc](reproduction.md#first-run-with-r).
+Use a working copy with any existing `outputs/contact/PF00502/` set aside.
+The driver checks the Git revision and R version before resuming old fits.
+
+The benchmark measures fit time and is optional. The small run uses the
+complete MSA for each regression and scores selected residue pairs. The full
+run scores every unordered pair, including adjacent residues. The figure
+commands can also be run separately on saved `pairs.csv` files.
 
 ```bash
 Rscript scripts/contact_inventory.R
@@ -53,4 +62,4 @@ The four-worker full calculation took 284.42 seconds. It scored 11,781 pairs wit
 
 For this family, the primary CATParc score ranked a randomly chosen structural contact above a randomly chosen noncontact about 82% of the time. SUP and L2 achieved weaker discrimination. These results reproduce the paper's leading method and show quantitative differences for all three methods. The authors' complete execution script and exact Table 1 score transformation were unavailable. SUP also differs despite having an explicit score, so the unspecified CATParc/L2 standardization alone cannot explain the full discrepancy. The numerical validations establish agreement with the checked-in package on the tested pairs. They do not establish which residuals the authors used to produce Table 1.
 
-For the independent check run `Rscript tests/contact_holdout.R PF00502`. The seed applies only to validation-pair selection. The full analysis includes all pairs and requires no seed.
+After the full run, use `Rscript tests/contact_holdout.R PF00502` for the independent check. It writes `holdout_direct.csv` in the full output directory and prints the largest relative errors against `pairs.csv`. The seed applies only to validation-pair selection. The full analysis includes all pairs and requires no seed.
